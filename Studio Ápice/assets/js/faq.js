@@ -1,0 +1,1 @@
+(() => { document.querySelectorAll('.faq details').forEach(item=>item.addEventListener('toggle',()=>{if(item.open)document.querySelectorAll('.faq details[open]').forEach(openItem=>{if(openItem!==item)openItem.removeAttribute('open')})})); })();
