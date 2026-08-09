@@ -1,0 +1,1 @@
+/* Reserved for a future gallery when approved visual assets are available. */
